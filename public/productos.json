@@ -1,0 +1,203 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Laptop HP 15",
+    "precio": 12500,
+    "categoria": "Laptops",
+    "emoji": "💻",
+    "marca": "HP",
+    "descripcion": "Laptop para trabajo y estudio.",
+    "stock": 10
+  },
+  {
+    "id": 2,
+    "nombre": "Laptop Lenovo IdeaPad",
+    "precio": 13999,
+    "categoria": "Laptops",
+    "emoji": "💻",
+    "marca": "Lenovo",
+    "descripcion": "Laptop para uso escolar y profesional.",
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor Samsung 24",
+    "precio": 3200,
+    "categoria": "Monitores",
+    "emoji": "🖥️",
+    "marca": "Samsung",
+    "descripcion": "Monitor de 24 pulgadas.",
+    "stock": 15
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor LG 27",
+    "precio": 4500,
+    "categoria": "Monitores",
+    "emoji": "🖥️",
+    "marca": "LG",
+    "descripcion": "Monitor de 27 pulgadas.",
+    "stock": 7
+  },
+  {
+    "id": 5,
+    "nombre": "Mouse Logitech",
+    "precio": 450,
+    "categoria": "Accesorios",
+    "emoji": "🖱️",
+    "marca": "Logitech",
+    "descripcion": "Mouse inalámbrico.",
+    "stock": 20
+  },
+  {
+    "id": 6,
+    "nombre": "Teclado Redragon",
+    "precio": 950,
+    "categoria": "Accesorios",
+    "emoji": "⌨️",
+    "marca": "Redragon",
+    "descripcion": "Teclado mecánico para computadora.",
+    "stock": 12
+  },
+  {
+    "id": 7,
+    "nombre": "Audífonos Sony",
+    "precio": 1200,
+    "categoria": "Audio",
+    "emoji": "🎧",
+    "marca": "Sony",
+    "descripcion": "Audífonos de alta calidad.",
+    "stock": 9
+  },
+  {
+    "id": 8,
+    "nombre": "Bocina JBL",
+    "precio": 1800,
+    "categoria": "Audio",
+    "emoji": "🔊",
+    "marca": "JBL",
+    "descripcion": "Bocina portátil Bluetooth.",
+    "stock": 6
+  },
+  {
+    "id": 9,
+    "nombre": "Tablet Samsung",
+    "precio": 5200,
+    "categoria": "Tablets",
+    "emoji": "📱",
+    "marca": "Samsung",
+    "descripcion": "Tablet para entretenimiento y estudio.",
+    "stock": 11
+  },
+  {
+    "id": 10,
+    "nombre": "iPad",
+    "precio": 10500,
+    "categoria": "Tablets",
+    "emoji": "📱",
+    "marca": "Apple",
+    "descripcion": "Tablet Apple para productividad.",
+    "stock": 5
+  },
+  {
+    "id": 11,
+    "nombre": "SSD Kingston 1TB",
+    "precio": 1600,
+    "categoria": "Almacenamiento",
+    "emoji": "💾",
+    "marca": "Kingston",
+    "descripcion": "Unidad de almacenamiento SSD.",
+    "stock": 14
+  },
+  {
+    "id": 12,
+    "nombre": "USB SanDisk 64GB",
+    "precio": 180,
+    "categoria": "Almacenamiento",
+    "emoji": "💽",
+    "marca": "SanDisk",
+    "descripcion": "Memoria USB de 64GB.",
+    "stock": 25
+  },
+  {
+    "id": 13,
+    "nombre": "Impresora HP",
+    "precio": 2400,
+    "categoria": "Impresoras",
+    "emoji": "🖨️",
+    "marca": "HP",
+    "descripcion": "Impresora multifuncional.",
+    "stock": 8
+  },
+  {
+    "id": 14,
+    "nombre": "Webcam Logitech",
+    "precio": 850,
+    "categoria": "Accesorios",
+    "emoji": "📷",
+    "marca": "Logitech",
+    "descripcion": "Cámara web para videollamadas.",
+    "stock": 10
+  },
+  {
+    "id": 15,
+    "nombre": "Router TP-Link",
+    "precio": 1100,
+    "categoria": "Redes",
+    "emoji": "📡",
+    "marca": "TP-Link",
+    "descripcion": "Router inalámbrico.",
+    "stock": 13
+  },
+  {
+    "id": 16,
+    "nombre": "Smartwatch Xiaomi",
+    "precio": 1400,
+    "categoria": "Accesorios",
+    "emoji": "⌚",
+    "marca": "Xiaomi",
+    "descripcion": "Reloj inteligente.",
+    "stock": 7
+  },
+  {
+    "id": 17,
+    "nombre": "Tarjeta gráfica NVIDIA",
+    "precio": 9500,
+    "categoria": "Componentes",
+    "emoji": "🎮",
+    "marca": "NVIDIA",
+    "descripcion": "Tarjeta gráfica para computadora.",
+    "stock": 4
+  },
+  {
+    "id": 18,
+    "nombre": "Procesador AMD Ryzen",
+    "precio": 4800,
+    "categoria": "Componentes",
+    "emoji": "⚙️",
+    "marca": "AMD",
+    "descripcion": "Procesador para PC.",
+    "stock": 6
+  },
+  {
+    "id": 19,
+    "nombre": "Micrófono Fifine",
+    "precio": 750,
+    "categoria": "Audio",
+    "emoji": "🎙️",
+    "marca": "Fifine",
+    "descripcion": "Micrófono para grabación y streaming.",
+    "stock": 9
+  },
+  {
+    "id": 20,
+    "nombre": "Silla Gamer",
+    "precio": 3500,
+    "categoria": "Muebles",
+    "emoji": "🪑",
+    "marca": "Cool Center",
+    "descripcion": "Silla para escritorio y videojuegos.",
+    "stock": 5
+  }
+]
